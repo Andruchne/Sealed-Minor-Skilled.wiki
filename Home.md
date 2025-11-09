@@ -41,7 +41,9 @@ By making the line inside the soul minigame change its light using shaders, I wa
 
 <h1> Save & Load System </h1>
 This system was implemented, to easily be able to try other possibilities inside the demo.<br>
-By saving all data tagged as "GameObject" onto a file, and reinstantiating the world with that data, this system was put in place.<br>
+By saving all data tagged as "GameObject" onto a file, and reinstantiating the world with that data,<br>
+this system was put in place.<br>
+<br>
 All UI functionalities were custom made as well.
 <br><br>
 
@@ -53,8 +55,9 @@ All UI functionalities were custom made as well.
 A custom dialogue system was developed, to be able to have pop-up dialogue in the game.<br>
 Benefits to this, opposed to using established plugins, was that I was able to control it however I liked,<br>
 without having to deep dive into foreign setups or logic.<br>
+<br>
 Additionally, the localization system of Godot was used, to get familiar with localization in games.<br>
-As such, an excel sheet was used which held all the dialogue id's and translations, referenced inside the dialogue logic.
+As such, an excel sheet was used which held all the dialogue IDs and translations, referenced inside the dialogue logic.
 <br><br>
 
 <img src="https://github.com/user-attachments/assets/96f45233-469e-4298-ab75-247ac606b8a5" alt="dialogue">
@@ -66,8 +69,10 @@ As such, an excel sheet was used which held all the dialogue id's and translatio
 <h1> Choices Matter </h1>
 One thing that always interests me in games, is the possibility to make the same scenario be different,<br>
 based on the decisions the player makes.<br>
+<br>
 In this game, using a memory system, your decisions also matter, affecting the way you get treated,<br>
 and possibly how you experience this small demo overall.<br>
+<br>
 Even though the core gameplay stays the same, it's still a good base of experience,<br>
 for more complex interactions and consequences for future projects.
 <br><br>
