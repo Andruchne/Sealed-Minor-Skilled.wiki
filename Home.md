@@ -22,6 +22,7 @@ As such, the blue channel was used for water, while the red channel was used for
 <img width="256" height="256" alt="Stone_Ground" src="https://github.com/user-attachments/assets/61855754-443a-4232-9ab9-e565be28065c" />
 <img width="256" height="256" alt="Stone_Ground_Moss" src="https://github.com/user-attachments/assets/edb608c2-f542-4b94-b149-194b9d57e38c" />
 <img width="256" height="256" alt="Water" src="https://github.com/user-attachments/assets/734057c9-e65e-41e2-97f7-c32419750365" />
+<br>
 <img width="493" height="561" alt="tiles" src="https://github.com/user-attachments/assets/f2b80ab5-0c8c-4093-aad3-a8649b6b3417" />
 <br>
 
